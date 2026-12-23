@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS PhotoUpload Tutorial
+  structure:
+    - type: space
+      key: space-photoupload-tutorial
+      title: XOOPS PhotoUpload Tutorial
+      path: photoupload-tutorial
+      default: true
+      content:
+        directory: ./
